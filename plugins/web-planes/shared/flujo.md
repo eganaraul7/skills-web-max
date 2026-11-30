@@ -60,7 +60,8 @@ Claude Design reemplaza a Figma y Stitch.
    - textos y fotos del cliente;
    - si faltan, fotos de bancos libres que correspondan al negocio, con su crédito;
    - nunca imágenes aleatorias ni de relleno.
-8. **Avance semanal:** resume a Raúl qué está listo, qué falta y en qué ronda va.
+8. **Código entendible:** estructura clara por módulos, nombres que dicen lo que hacen y comentarios en español donde la lógica no es obvia (reglas de negocio, cálculos, seguridad). Ponytail ahorra código en la lógica, nunca en el diseño (ver `herramientas.md`).
+9. **Avance semanal:** resume a Raúl qué está listo, qué falta y en qué ronda va.
 
 ## 3. Fase 7 · Optimización
 

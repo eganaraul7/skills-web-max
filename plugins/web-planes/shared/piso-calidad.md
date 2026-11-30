@@ -11,6 +11,10 @@ El Básico también tiene que ser bueno. Esto no baja nunca, sea cual sea el pla
 - [ ] Sin lorem ipsum, sin "Lorem", sin "TODO", sin secciones vacías.
 - [ ] Sin imágenes rotas, de relleno ni que no correspondan al negocio. Toda imagen tiene `alt` con sentido, o `alt=""` si es decorativa.
 
+### Código
+- [ ] Estructura clara y comentarios en español en la lógica no obvia; README del proyecto con cómo instalarlo y dónde está cada cosa.
+- [ ] El diseño aprobado está completo: no se recortó ninguna animación, sección ni detalle para ahorrar código.
+
 ### Pantallas
 - [ ] Se ve perfecto en **celular (375 px), tablet (768 px) y computadora (1440 px)**.
 - [ ] **Nada se sale por los lados**: `scrollWidth` igual a `clientWidth` en las tres medidas.

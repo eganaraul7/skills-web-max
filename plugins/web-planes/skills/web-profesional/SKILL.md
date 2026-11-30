@@ -18,11 +18,13 @@ Los archivos compartidos están en `../../shared/`, relativo a esta SKILL.md.
 
 | Aspecto | Nivel Profesional |
 |---|---|
-| Diseño | **A medida**, con un tono definido por escrito: 3 adjetivos y lo que la marca no es. Paleta y tipografía elegidas para el proyecto. Dirección y revisión con `impeccable` y `taste-skill`; `ui-ux-pro-max` y `unslop` como en el Básico |
+| Diseño | **A medida**, con un tono definido por escrito: 3 adjetivos y lo que la marca no es. Paleta y tipografía elegidas para el proyecto. Dirección y revisión con `impeccable` y `taste-skill`; identidad con `brand` y tokens con `design-system`; `ui-ux-pro-max`, `ui-styling` y `unslop` como en el Básico |
 | Propuestas en Claude Design | Hasta 3 |
 | Animación | Moderada: textos que aparecen al hacer scroll, parallax ligero y hover trabajado (`emil-design-eng`, `animate`). Siempre con `prefers-reduced-motion` |
 | Contenido | Más fotos y secciones. Imágenes en AVIF/WebP en varios tamaños con `srcset`; vídeos comprimidos con póster; nada pesa más de lo necesario |
-| SEO | On-page completo (jerarquía de títulos, enlaces internos, textos con las palabras que busca el cliente) y analítica tras el consentimiento de cookies |
+| Textos | Lo del Básico, más `marketing-skills:marketing-psychology` y `marketing-skills:cro` para que cada sección empuje al contacto o a la compra |
+| SEO | On-page completo (jerarquía de títulos, enlaces internos, textos con las palabras que busca el cliente), estructura del sitio con `marketing-skills:site-architecture`, datos estructurados con `marketing-skills:schema` y analítica tras el consentimiento de cookies |
+| Código | Corto y simple en la lógica con **Ponytail** (backend, vistas, scripts), pero siempre **estructurado y comentado en español** para que cualquiera lo entienda. Ponytail nunca toca el diseño ni el frontend visual (ver `shared/herramientas.md`) |
 | Accesibilidad | AA, revisada con `design:accessibility-review` |
 | Stack | HTML, CSS y JS, o **Astro / React** si el proyecto lo pide. Con React: `vercel-react-best-practices` y componentes de **Cult UI** adaptados al diseño. Django para la trastienda de webs y PHP para sistemas (ver `shared/stack-hosting.md`) |
 | CMS | Solo si se compró como extra ($40 a $60). Ver `shared/cms.md` |
@@ -48,7 +50,8 @@ Los archivos compartidos están en `../../shared/`, relativo a esta SKILL.md.
    - todo lo del Básico;
    - pasada de `impeccable`;
    - revisión de accesibilidad AA;
-   - SEO on-page (`searchfit-seo:on-page-seo`);
+   - SEO on-page y datos estructurados (`marketing-skills:seo-audit` y `marketing-skills:schema`);
+   - revisión de conversión (`marketing-skills:cro`);
    - en los sistemas y tiendas, prueba de carga (`shared/seguridad.md`, punto 7).
 
    Luego la fase 8 con 3 rondas de revisión.

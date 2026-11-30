@@ -18,11 +18,13 @@ Los archivos compartidos están en `../../shared/`, relativo a esta SKILL.md.
 
 | Aspecto | Nivel Premium |
 |---|---|
-| Diseño | **Exclusivo.** Estudio de la marca y del público, 2 o 3 referencias de calidad estudiadas en el navegador (se toman como listón, nunca se copian), concepto escrito, sistema de diseño propio y propósito definido para cada sección y cada frase. `impeccable` completo, `taste-skill`, `apple-design`, `ui-ux-pro-max` y `unslop` |
+| Diseño | **Exclusivo.** Estudio de la marca y del público, 2 o 3 referencias de calidad estudiadas en el navegador (se toman como listón, nunca se copian), concepto escrito, sistema de diseño propio y propósito definido para cada sección y cada frase. `impeccable` completo, `taste-skill`, `apple-design`, `brand`, `design-system`, `ui-ux-pro-max`, `ui-styling` y `unslop`. Piezas gráficas a medida con `canvas-design` y banners con `banner-design` |
 | Propuestas en Claude Design | Hasta 3 |
 | Animación | **Avanzada:** GSAP con ScrollTrigger y SplitText, Lenis, secciones fijas y horizontales, revelados con clip-path, transiciones entre páginas, canvas o vídeo controlado por el scroll y microinteracciones. Coreografía con `choreograph`, rendimiento con `animation-performance`, revisión con `review-animations`. Siempre con `prefers-reduced-motion` y una versión estática digna |
 | Contenido | Fotos y vídeo **seleccionados uno a uno** y fieles al negocio; recortes y recursos hechos a medida; AVIF/WebP en 3 tamaños con LQIP; vídeo recodificado con ffmpeg. Optimizado al máximo |
-| SEO | El más completo: on-page, datos estructurados (schema.org), sitemap, SEO de cada producto y velocidad **medida antes y después con un informe corto** |
+| Textos | Lo del Profesional (copywriting, copy-editing, psicología de marketing, CRO), con cada frase pensada para su sección; `marketing-skills:popups` solo si aportan y nunca molestando |
+| SEO | El más completo: on-page, arquitectura del sitio, datos estructurados (schema.org), SEO de cada producto, **SEO para buscadores con IA** (`marketing-skills:ai-seo`), **medición de conversiones** (`marketing-skills:conversion-tracking`) y velocidad **medida antes y después con un informe corto** |
+| Código | Lógica corta con **Ponytail**, estructurada y comentada en español. **En el Premium, Ponytail no simplifica nada del frontend:** la animación, las microinteracciones y los detalles son el producto |
 | Accesibilidad | AA revisada a fondo: teclado, lector de pantalla, contraste y movimiento reducido |
 | Velocidad | 90 o más con las animaciones y el vídeo. Cuesta más trabajo y es parte de lo que se cobra |
 | Stack | **Astro / React** en la vitrina (con Cult UI y `vercel-react-best-practices` cuando haya React), Django para la trastienda y PHP o Django para sistemas muy a medida (ver `shared/stack-hosting.md`) |
@@ -52,6 +54,7 @@ Aun en Premium, una landing o un sitio **no se convierte en e-commerce** (ver `s
 7. **Revisión:**
    - todo lo del Profesional;
    - pasada final de `impeccable`;
+   - revisión de conversión (`marketing-skills:cro`) y de SEO para IA (`marketing-skills:ai-seo`);
    - `break-ui` con datos extremos;
    - `review-animations`;
    - auditoría completa del sitio;

@@ -29,7 +29,11 @@ Para actualizar después de un cambio en el repo:
 claude plugin marketplace update skills-web-max
 ```
 
-El plugin trae configurado el MCP de Playwright. Las demás skills que usa cada plan (Impeccable, Emil Kowalski, Taste, UI UX Pro Max, Unslop, Humanizer, Superpowers…) se instalan aparte: ver `plugins/web-planes/shared/herramientas.md`.
+El plugin trae configurado el MCP de Playwright. Las demás skills y plugins que usa cada plan se instalan aparte. La lista completa, con su origen, está en `plugins/web-planes/shared/herramientas.md`:
+- **Plugins:** Superpowers, Ponytail y Marketing Skills.
+- **Skills:** Impeccable, Emil Kowalski, Taste, UI UX Pro Max (con brand, design-system, ui-styling, banner-design y slides), webapp-testing, canvas-design, Unslop y Humanizer.
+
+Las herramientas van mejorando con el plan, para que la diferencia entre Básico, Profesional y Premium se note.
 
 ## Usar
 

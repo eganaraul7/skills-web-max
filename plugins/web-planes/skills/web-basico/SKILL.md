@@ -18,11 +18,13 @@ Los archivos compartidos están en `../../shared/`, relativo a esta SKILL.md. L�
 
 | Aspecto | Nivel Básico |
 |---|---|
-| Diseño | Estructura base limpia con el logo, los colores y la tipografía del cliente. Bonito y coherente, sin dirección de arte. Usa `ui-ux-pro-max` para elegir una paleta y una pareja tipográfica adecuadas al rubro, y `unslop` para que no parezca hecho por IA |
+| Diseño | Estructura base limpia con el logo, los colores y la tipografía del cliente. Bonito y coherente, sin dirección de arte. Usa `ui-ux-pro-max` para elegir una paleta y una pareja tipográfica adecuadas al rubro, `ui-styling` para los patrones de estilo y `unslop` para que no parezca hecho por IA |
 | Propuestas en Claude Design | Hasta 2 |
 | Animación | Solo transiciones suaves en CSS: hover, foco y aparición simple. Nada de scroll avanzado ni librerías de animación |
-| Contenido | Fotos de bancos libres acordes al negocio, en WebP con carga diferida. Textos pasados por `humanizer` |
-| SEO | Básico: título y descripción, Open Graph, sitemap, robots y un `<h1>` por página |
+| Contenido | Fotos de bancos libres acordes al negocio, en WebP con carga diferida |
+| Textos | Escritos para vender con `marketing-skills:copywriting`, revisados con `marketing-skills:copy-editing` y pasados por `humanizer` |
+| SEO | Básico: título y descripción, Open Graph, sitemap, robots y un `<h1>` por página, revisado con `marketing-skills:seo-audit` |
+| Código | Corto y simple en la lógica con **Ponytail** (backend, vistas, scripts), pero siempre **estructurado y comentado en español** para que cualquiera lo entienda. Ponytail nunca toca el diseño ni el frontend visual (ver `shared/herramientas.md`) |
 | Accesibilidad | De base: contraste legible, `alt`, foco visible y etiquetas en los formularios |
 | Stack | HTML, CSS y JS. Django solo si es e-commerce; PHP (`shared/base-sistemas-php/`) si es un sistema |
 | CMS | Solo si se compró como extra ($30). Ver `shared/cms.md` |
@@ -43,7 +45,7 @@ Los archivos compartidos están en `../../shared/`, relativo a esta SKILL.md. L�
 2. **Producción:** fase 6. Plan de archivos, confirmación de Raúl, Git, y construir reproduciendo el diseño aprobado.
 3. **Siempre:** `shared/seguridad.md` (completo, también en el Básico), `shared/legal.md` (privacidad, términos, cookies con preferencias, consentimiento en los formularios y pie del negocio) y la implementación de `shared/cookies/`.
 4. **Optimización:** fase 7, con PageSpeed móvil de 90 o más.
-5. **Revisión:** `shared/piso-calidad.md` completo, con `shared/scripts/auditoria.py`, Playwright en 375, 768 y 1440 px y `web-design-guidelines`. Luego la fase 8 con 2 rondas de revisión.
+5. **Revisión:** `shared/piso-calidad.md` completo, con `shared/scripts/auditoria.py`, `webapp-testing` y Playwright en 375, 768 y 1440 px, y `web-design-guidelines`. Luego la fase 8 con 2 rondas de revisión.
 
 ## Al terminar cada fase
 Dile a Raúl qué quedó listo, qué se comprobó (con cifras: PageSpeed, auditoría, consola) y qué falta. No digas que algo funciona si no lo probaste.
